@@ -1,6 +1,6 @@
 - [Inicio](README.md)
 
-- UT7
+- UT2 - Instalaciones
   - [Tarea 1. Instalar GNU/Linux y actualizar](UT2/Tarea1.md)
   - [Tarea 2. Instalar Windows](UT2/Tarea2.md)
   - [Tarea 3. Controladores](UT2/Tarea3.md)
