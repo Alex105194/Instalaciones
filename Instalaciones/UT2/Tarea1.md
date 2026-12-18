@@ -83,15 +83,15 @@ GNU/Linux: no tiene en cuenta la instalación desatendida; aunque no se marque, 
 Con tres comandos vamos a realizar estas instalaciones:
 1. sudo apt update: con este comando actualizamos los paquetes.
 
-![](UT2/imagenes/T1/Imagen2.1.png)
+![](imagenes/T1/Imagen2.1.png)
 
 2. sudo apt upgrade -y: actualizamos las aplicaciones instaladas.
 
-![](UT2/imagenes/T1/Imagen2.2.png)
+![](imagenes/T1/Imagen2.2.png)
 
 3. sudo apt full-upgrade -y: actualiza los paquetes del sistema y sus dependencias
 
-![](UT2/imagenes/T1/Imagen2.3.png)
+![](imagenes/T1/Imagen2.3.png)
 
 4. Reinicia el ordenador para que los cambios se apliquen.
 
